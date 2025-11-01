@@ -1,0 +1,15 @@
+# Node modules
+node_modules/
+
+# Wrangler local state / dev artifacts
+.wrangler/
+
+# OS/editor junk
+.DS_Store
+*.log
+
+# Env / build stuff
+dist/
+*.local
+*.env
+*.env.*

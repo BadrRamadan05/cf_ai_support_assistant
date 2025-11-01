@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>cf_ai_support_assistant</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <style>
+      :root {
+        color-scheme: light dark;
+        --border: #cfcfcf;
+        --bg: #fff;
+        --bg-alt: #f5f5f5;
+        --text: #111;
+        --radius: 0.75rem;
+        --pad: 1rem;
+        font-family: system-ui, -apple-system, BlinkMacSystemFont, "Inter",
+          Roboto, sans-serif;
+      }
+      body {
+        background: var(--bg);
+        color: var(--text);
+        max-width: 600px;
+        margin: 2rem auto;
+        padding: var(--pad);
+        line-height: 1.4;
+      }
+      h1 {
+        margin: 0 0 0.5rem;
+        font-size: 1.1rem;
+        font-weight: 600;
+      }
+      p.tagline {
+        margin: 0 0 1rem;
+        font-size: 0.9rem;
+        color: #555;
+      }
+      #log {
+        border: 1px solid var(--border);
+        border-radius: var(--radius);
+        background: var(--bg-alt);
+        padding: var(--pad);
+        min-height: 240px;
+        max-height: 320px;
+        overflow-y: auto;
+        white-space: pre-wrap;
+        font-size: 0.9rem;
+      }
+      .row {
+        display: flex;
+        gap: 0.5rem;
+        margin-top: 1rem;
+      }
+      #msg {
+        flex: 1;
+        border-radius: var(--radius);
+        border: 1px solid var(--border);
+        font-size: 1rem;
+        padding: 0.75rem;
+      }
+      #send {
+        border-radius: var(--radius);
+        border: 1px solid var(--border);
+        background: var(--bg-alt);
+        font-size: 1rem;
+        line-height: 1;
+        padding: 0.75rem 1rem;
+        cursor: pointer;
+      }
+      #status {
+        margin-top: 0.5rem;
+        font-size: 0.8rem;
+        color: #666;
+        min-height: 1.2em;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>Cloudflare AI Support Assistant</h1>
+    <p class="tagline">
+      Ask about a problem. The assistant classifies it and suggests next steps.
+    </p>
+
+    <div id="log"></div>
+
+    <div class="row">
+      <input id="msg" placeholder="Describe your issue..." />
+      <button id="send">Send</button>
+    </div>
+
+    <div id="status"></div>
+
+    <script src="./chat.js"></script>
+  </body>
+</html>

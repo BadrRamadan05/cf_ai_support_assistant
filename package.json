@@ -1,0 +1,17 @@
+{
+  "name": "cf_ai_support_assistant",
+  "version": "0.0.1",
+  "private": true,
+  "scripts": {
+    "dev": "npx wrangler dev",
+    "deploy": "npx wrangler deploy",
+    "format": "prettier --write .",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@cloudflare/workers-types": "^4.20251014.0",
+    "prettier": "^3.2.0",
+    "typescript": "^5.4.0",
+    "wrangler": "^4.45.3"
+  }
+}
